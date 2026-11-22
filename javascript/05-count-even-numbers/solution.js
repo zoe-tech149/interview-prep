@@ -15,3 +15,5 @@ function countEvens(nums) {
   return evenNums;
 
 }
+
+console.log(countEvens([3, 8, 12, 5, 6])); // 0
