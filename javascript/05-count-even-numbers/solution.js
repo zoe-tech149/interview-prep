@@ -6,7 +6,7 @@ function countEvens(nums) {
 
     const number = nums[i];
 
-    if (number / 2 === 0 ) {
+    if (number % 2 === 0 ) {
       evenNums++;
     }
 
@@ -16,4 +16,4 @@ function countEvens(nums) {
 
 }
 
-console.log(countEvens([3, 8, 12, 5, 6])); // 0
+console.log(countEvens([3, 8, 12, 5, 6])); 
