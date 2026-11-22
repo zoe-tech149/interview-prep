@@ -12,4 +12,6 @@ function countEvens(nums) {
 
   }
 
+  return evenNums;
+
 }
