@@ -7,7 +7,7 @@ function countEvens(nums) {
     const number = nums[i];
 
     if (number / 2 === 0 ) {
-
+      evenNums++;
     }
 
   }
