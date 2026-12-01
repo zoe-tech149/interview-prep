@@ -5,7 +5,7 @@ function findMaxConsecutiveOnes(nums) {
 
   for (let i = 0; i < nums.length; i++) {
 
-    if (num[1] === 1) {
+    if (nums[i] === 1) {
 
       currentLength++;
 
@@ -21,3 +21,5 @@ function findMaxConsecutiveOnes(nums) {
   return bestLength;
   
 }
+
+console.log(findMaxConsecutiveOnes([1, 1, 0, 1, 1, 1, 0, 1])); 
