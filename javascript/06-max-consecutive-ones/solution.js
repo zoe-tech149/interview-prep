@@ -12,8 +12,10 @@ function findMaxConsecutiveOnes(nums) {
       if (currentLength > bestLength){
         bestLength = currentLength;
       }
+    } else {
+      
+      currentLength = 0;
     }
-    
   }
   
 }
