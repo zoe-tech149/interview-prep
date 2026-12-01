@@ -4,6 +4,11 @@ function findMaxConsecutiveOnes(nums) {
   let currentLength = 0;
 
   for (let i = 0; i < nums.length; i++) {
+
+    if (num[1] === 1) {
+
+      
+    }
     
   }
   
