@@ -7,7 +7,7 @@ function findMaxConsecutiveOnes(nums) {
 
     if (num[1] === 1) {
 
-      
+      currentLength++;
     }
     
   }
