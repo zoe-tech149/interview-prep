@@ -17,5 +17,7 @@ function findMaxConsecutiveOnes(nums) {
       currentLength = 0;
     }
   }
+
+  return bestLength;
   
 }
