@@ -19,3 +19,6 @@ function findMaxConsecutiveEvens(nums){
   
   return bestLength;
 }
+
+console.log(findMaxConsecutiveEvens([2, 4, 5, 6, 8, 10]));
+// Expected output: 3
