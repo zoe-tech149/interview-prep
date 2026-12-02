@@ -7,6 +7,8 @@ function findMaxConsecutiveEvens(nums){
 
     if (nums[i] % 2 === 0) {
       currentLength++;
+    } else {
+      currentLength = 0;
     }
   
   }
